@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.homepage {
+  height: 100vh;
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1621955964441-c173e01c135b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1486")
+    center/cover no-repeat;
+}
+.intro,
+.topnav {
+  position: relative;
+}
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.logo {
+  cursor: pointer;
+}
+
+.signin {
+  font-size: 20px;
+  font-weight: 100;
+  cursor: pointer;
+  background-color: rgba(241, 20, 20, 0.92);
+  color: white;
+  padding: 5px;
+  border-radius: 10%;
+}
+
+.intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: auto;
+  height: 50vh;
+}
+
+h1 {
+  color: white;
+  font-weight: bold;
+  font-size: 50px;
+}
+
+.s {
+  font-size: 25px;
+  color: azure;
+  font-weight: 400;
+}
+.ready {
+  color: aliceblue;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#email {
+  padding: 15px;
+  text-align: center;
+  font-size: 15px;
+  padding-left: 45px;
+  padding-right: 45px;
+  background-color: darkgrey;
+  border: none;
+  border-radius: 3%;
+  cursor: pointer;
+}
+
+#btn {
+  padding: 15px;
+  text-align: center;
+  font-size: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border: none;
+  background-color: rgba(255, 0, 0, 0.879);
+  border-radius: 3%;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .s {
+    font-size: 18px;
+  }
+  #email {
+    width: 80%;
+    margin-bottom: 10px;
+  }
+  #btn {
+    width: 50%;
+  }
+
+  .flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
